@@ -29191,5 +29191,20 @@ const data2: Protocol[] = [
     rugged: true,
     deadUrl: true,
   },
+    {
+    id: "arbitrage-inc",
+    name: "Arbitrage Inc",
+    url: "https://arbitrage-inc.exchange",
+    logo: "https://arbitrage-inc.exchange/og-image.png",
+    category: "Aggregator",
+    chains: ["BSC"],
+    twitter: "Arbitrageincept",
+    description: "All-in-one DeFi aggregator on BNB Smart Chain. Routes swaps through PancakeSwap V2 and KyberSwap. Features deflationary ARB Inc token with BNB reward distributions to holders every 12 hours.",
+    symbol: "ARBINC",
+    address: "0x5EE54869Ecd5E752C31aF095187326D4A4D50e1c",
+    gecko_id: "",
+    cmcId: null,
+    tags: ["Aggregator"],
+  },
 ];
 export default data2;
